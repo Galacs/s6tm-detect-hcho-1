@@ -1,5 +1,7 @@
 # S6TM Detect HCHO 1
 
+*2026-11-02 - 2026-11-21*
+
 HCHO sensor module 1 for the detect series with formaldehyde and humidity/temperature sensing, 3.3V/3.7V power rails, 5V 1A input efuse and CAN interface.
 
 ## IC List
@@ -11,6 +13,11 @@ HCHO sensor module 1 for the detect series with formaldehyde and humidity/temper
 - TPS259472A (5A input eFuse)
 - TPS7A2033P (3V3 LDO)
 - 2x TPS6282x (buck converter)
+
+## Related repositories
+
+- [Galacs/s6tm-detect-air-1](https://github.com/Galacs/s6tm-detect-air-1) (S6TM detect board)
+- [Galacs/s6tm-detect-cb-1](https://github.com/Galacs/s6tm-detect-cb-1) (S6TM detect board)
 
 ## Top preview
 
